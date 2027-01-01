@@ -1,0 +1,328 @@
+world: wasteland
+world-border:
+  enabled: true
+  radius: 2000
+  center-x: 0.0
+  center-z: 0.0
+spawn-world: wiberise_spawn
+safe-zone-radius: 80
+brand: WibeRise
+winter:
+  blizzard-enabled: true
+  snow-in-spawn: true
+  snow-particles-per-player: 5
+rifle-range: 32.0
+rifle-damage: 8.0
+rifle-cooldown-ticks: 8
+weapons:
+  headshot-multiplier: 1.5
+  ads:
+    # Множитель скорости ходьбы в прицеле (обычная скорость игрока = 0.1)
+    walk-speed: 0.065
+    # Множитель разброса оружия в прицеле (0.35 = разброс меньше на 65%)
+    spread-multiplier: 0.35
+    # Зум при прицеливании: уровень Slowness по оружию (0 = 0.85 FOV, 1 = 0.70, 2 = 0.55, 3 = 0.40, 4 = 0.25)
+    # Прицел рисует оверлей из ресурспака: sniper = круглая оптика с сеткой,
+    # rifle/aks/smg/revolver = тёмный фокус по краям, pistol/shotgun = лёгкая виньетка.
+    zoom:
+      pistol: 1
+      shotgun: 1
+      revolver: 2
+      smg: 2
+      rifle: 3
+      aks: 3
+      sniper: 4
+      pkm: 2
+      svd: 3
+      deagle: 2
+      spas: 1
+  pistol:
+    damage: 5.0
+    cooldown-ticks: 5
+    range: 24.0
+    pellets: 1
+    spread: 0.0
+    noise: 0.5
+    magazine: 17
+    reload-ticks: 24
+    auto: false
+    # --- магазин/перезарядка/режим огня ---
+  shotgun:
+    damage: 4.0
+    cooldown-ticks: 20
+    range: 14.0
+    pellets: 6
+    spread: 0.11
+    noise: 1.5
+    magazine: 7
+    reload-ticks: 48
+    auto: false
+    # --- магазин/перезарядка/режим огня ---
+  rifle:
+    damage: 8.0
+    cooldown-ticks: 8
+    range: 32.0
+    pellets: 1
+    spread: 0.0
+    noise: 1.0
+    magazine: 30
+    reload-ticks: 42
+    auto: true
+    # --- магазин/перезарядка/режим огня ---
+  aks:
+    damage: 6.5
+    cooldown-ticks: 6
+    range: 26.0
+    pellets: 1
+    spread: 0.03
+    noise: 0.7
+    magazine: 30
+    reload-ticks: 36
+    auto: true
+  sniper:
+    damage: 24.0
+    cooldown-ticks: 45
+    range: 64.0
+    pellets: 1
+    spread: 0.0
+    noise: 1.5
+    magazine: 5
+    reload-ticks: 55
+    auto: false
+    # --- магазин/перезарядка/режим огня ---
+  smg:
+    damage: 4.0
+    cooldown-ticks: 3
+    range: 20.0
+    pellets: 1
+    spread: 0.035
+    noise: 0.8
+    magazine: 30
+    reload-ticks: 36
+    auto: true
+    # --- магазин/перезарядка/режим огня ---
+  revolver:
+    damage: 11.0
+    cooldown-ticks: 16
+    range: 28.0
+    pellets: 1
+    spread: 0.0
+    noise: 1.1
+    magazine: 6
+    reload-ticks: 50
+    auto: false
+    # --- магазин/перезарядка/режим огня ---
+  pkm:
+    damage: 9.0
+    cooldown-ticks: 4
+    range: 36.0
+    pellets: 1
+    spread: 0.035
+    noise: 1.6
+    magazine: 100
+    reload-ticks: 110
+    auto: true
+    # --- пулемёт: ленточное питание, тяжёлый и очень громкий ---
+  svd:
+    damage: 15.0
+    cooldown-ticks: 14
+    range: 48.0
+    pellets: 1
+    spread: 0.0
+    noise: 1.3
+    magazine: 10
+    reload-ticks: 60
+    auto: false
+    # --- снайперская винтовка с оптикой ПСО-1 ---
+  deagle:
+    damage: 13.0
+    cooldown-ticks: 12
+    range: 30.0
+    pellets: 1
+    spread: 0.012
+    noise: 1.25
+    magazine: 7
+    reload-ticks: 36
+    auto: false
+    # --- тяжёлый пистолет .50 AE под револьверный патрон ---
+  spas:
+    damage: 4.5
+    cooldown-ticks: 11
+    range: 18.0
+    pellets: 6
+    spread: 0.095
+    noise: 1.55
+    magazine: 8
+    reload-ticks: 64
+    auto: false
+    # --- самозарядный боевой дробовик ---
+noise-radius: 24.0
+noise-zombie-limit: 40
+noise-max-spawns: 3
+smart-zombies:
+  city-chance: 0.46
+  military-chance: 0.20
+  village-chance: 0.14
+  drowned-chance: 0.08
+  runner-chance: 0.05
+  brute-chance: 0.03
+  hazmat-chance: 0.02
+  winter-chance: 0.02
+  city-health: 20.0
+drone-duration-seconds: 30
+tab:
+  enabled: true
+scoreboard:
+  enabled: true
+medic:
+  heal-price: 25
+mechanic:
+  upgrade-prices:
+    1: 150
+    2: 300
+    3: 500
+donation:
+  start-crystals: 150
+  rank-prices:
+    1: 100
+    2: 250
+    3: 500
+  key-prices:
+    winter: 40
+    hunter: 90
+    legend: 180
+  bundle-prices:
+    starter: 30
+    hunter: 70
+  exchange:
+    crystals: 15
+    credits: 1500
+resource-pack:
+  enabled: true
+  bind: 0.0.0.0
+  port: 33279
+  public-host: wiberise.myserver.best
+  required: false
+  external-url: https://raw.githubusercontent.com/GENT1X/wiberise-resourcepack/main/wiberise-pack.zip?v=0cb82fa2
+  skins:
+    auction: https://files.catbox.moe/mxw1v0.png
+    buyer: https://files.catbox.moe/ri6n2n.png
+    gunsmith: https://files.catbox.moe/tg2n0p.png
+    info: https://files.catbox.moe/td5wns.png
+    mechanic: https://files.catbox.moe/nu3k8y.png
+    medic: https://files.catbox.moe/zr3pin.png
+    quests: https://files.catbox.moe/2aogtw.png
+    trader: https://files.catbox.moe/i58vnl.png
+market:
+  sell-prices:
+    rotten_flesh: 2
+    iron_nugget: 3
+    bread: 5
+    string: 2
+    arrow: 1
+    leather: 4
+    coal: 5
+    iron_ingot: 18
+    gold_nugget: 8
+    gold_ingot: 60
+    copper_ingot: 9
+    diamond: 120
+    emerald: 80
+    redstone: 6
+  buy-prices:
+    bread: 8
+    tushonka: 22
+    bandage: 25
+    ammo: 12
+    medkit: 75
+    pistol: 120
+    shotgun: 320
+    rifle: 250
+    aks: 350
+    sniper: 600
+    pkm: 950
+    svd: 800
+    deagle: 520
+    spas: 640
+    smg: 300
+    revolver: 450
+    drone: 180
+    ammo32: 40
+    ammo_pistol: 14
+    ammo_revolver: 18
+    ammo_shotgun: 16
+    ammo_rifle: 22
+    ammo_sniper: 34
+    leather_helmet: 40
+    leather_chestplate: 65
+    leather_leggings: 55
+    leather_boots: 35
+    iron_helmet: 100
+    iron_chestplate: 160
+    iron_leggings: 140
+    iron_boots: 90
+blocked-commands-in-safe-zone:
+- kill
+- sethome
+- home
+safehouse:
+  x: -140.5
+  y: 59.0
+  z: -85.5
+  yaw: -90.0
+  pitch: 7.1
+arena:
+  enabled: true
+  center-x: 8
+  center-y: 60
+  center-z: 12
+  radius: 8
+  legacy-cleanup: true
+  kill-reward: 75
+  kit:
+    gun: rifle
+    ammo: 32
+  auto-build: true
+automine:
+  duration-seconds: 240
+  cycle-seconds: 20
+  capacity: 12
+  start-price: 0
+houses:
+  price: 2500
+  radius: 9
+clans:
+  create-cost: 500
+  home-cooldown-seconds: 60
+events:
+  enabled: true
+  tips-enabled: true
+  tips-interval-seconds: 110
+  airdrop:
+    enabled: true
+    interval-minutes: 8
+    despawn-seconds: 600
+  blood-moon:
+    enabled: true
+    interval-minutes: 18
+    duration-seconds: 180
+    kill-bonus: 12
+  boss:
+    enabled: true
+    interval-minutes: 25
+    health: 140
+    despawn-seconds: 480
+    adopt-seconds: 180
+    scale: 2.4
+    damage: 12.0
+    speed: 0.30
+    slam-damage: 9.0
+    reward-credits: 500
+    reward-crystals: 5
+daily:
+  base-credits: 120
+  streak-bonus: 20
+  crystals-every-7-days: 5
+roulette:
+  min-bet: 10
+  max-bet: 5000
